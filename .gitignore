@@ -1,0 +1,49 @@
+# =========================
+# OS / System junk
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# Obsidian core
+# =========================
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+
+# Optional: ignore ALL Obsidian config (if you want a clean vault repo)
+# .obsidian/
+
+# =========================
+# Plugin & temp files
+# =========================
+*.log
+*.tmp
+
+# =========================
+# Node (if using plugins/themes dev)
+# =========================
+node_modules/
+dist/
+
+# =========================
+# Backups / exports
+# =========================
+*.zip
+*.bak
+
+# =========================
+# Personal / sensitive files
+# =========================
+.env
+.env.*
+
+# =========================
+# Documents (pdfs, word)
+# =========================
+*.pdf
+*.docx
+*.doc
+
